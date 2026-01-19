@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Care Doc</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="pill.png" type="image/x-icon">
+    <link href='https://cdn.boxicons.com/3.0.6/fonts/basic/boxicons.min.css' rel='stylesheet'>
+    <link href='https://cdn.boxicons.com/3.0.6/fonts/brands/boxicons-brands.min.css' rel='stylesheet'>
+    <!-- <script defer src="script.js"></script> -->
+</head>
+<body>
+    <main>
+        <section>
+            <h1>Patients</h1>
+            <hr>
+            <h3>Patients List / <span>Patient Details</span></h3>
+            <div class="patient-profile">
+                <img class="profile-picture" src="" alt="profile picture of patient">
+                <div class="patient-info">
+                    <span class="patient-name"></span>
+                    <span class="active">Active</span>
+                    <br><br>
+                    <span class="patient-id">ID:</span>
+                    <i class='bx  bxs-radio-circle' style='color:#dadada'></i> 
+                    <span>
+                        <i class='bx  bx-phone-ring' style='color:#7e7e7e'></i> 
+                        <span class="patient-phone"></span>
+                    </span>
+                </div>
+            </div>
+
+            <ul class="tabs">
+                <li>Details</li>
+                <li>Appointement <span>02</span></li>
+                <li>Insurance</li>
+                <li>Chat <span>07</span></li>
+                <li>Notes <span>10</span></li>
+                <li>Attachments <span>08</span></li>
+            </ul>
+
+            <select class="tabs-drop" name="" id="">
+                <option value="">Details</option>
+                <option value="">Appointement</option>
+                <option value="">Insurance</option>
+                <option value="">Chat</option>
+                <option value="">Notes</option>
+                <option value="">Attachments</option>
+            </select>
+            <hr>
+            <h3 class="personal">Personal Information</h3>
+
+            <table class="patient-details-first">
+                <tr class="first-tr">
+                    <td>First Name</td>
+                    <td>Last Name</td>
+                    <td>Country</td>
+                    <td>Age</td>
+                </tr>
+                <tr id="name-part" class="second-tr">
+                    <td>Henry</td>
+                    <td>Wilson</td>
+                    <td>Denim Wilson</td>
+                    <td>32Y</td>
+                </tr>
+                <tr class="first-tr">
+                    <td>Gender</td>
+                    <td>Phone Number</td>
+                    <td>Email Id</td>
+                    <td>Address</td>
+                </tr>
+                <tr id="contact-part" class="second-tr">
+                    <td>Male</td>
+                    <td>+2348012345678</td>
+                    <td>henry@gmail.com</td>
+                    <td>123 Main Street</td>
+                </tr>
+                <tr class="first-tr">
+                    <td>Date of Birth</td>
+                    <td>Blood Group</td>
+                    <td>Marital Status</td>
+                </tr>
+                <tr id="personal-part" class="second-tr">
+                    <td>30/06/1996</td>
+                    <td>0+</td>
+                    <td>Married</td>
+                </tr>
+            </table>
+            <table class="patient-details-second">
+                <tr class="first-tr">
+                    <td>First Name</td>
+                    <td>Last Name</td>
+                </tr>
+                <tr class="second-tr">
+                    <td>Henry</td>
+                    <td>Wilson</td>
+                </tr>
+                <tr class="first-tr">
+                    <td>Father's Name</td>
+                    <td>Age</td>
+                </tr>
+                <tr class="second-tr">
+                    <td>Denim Wilson</td>
+                    <td>32Y</td>
+                </tr>
+            </table>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

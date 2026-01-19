@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Raleway", sans-serif;
+}
+
+.product-container {
+    width: 80%;
+    padding: 20px;
+    border: solid 1px red;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.product-item {
+    width: 32.5%;
+    position: relative;
+}
+
+.product-item img {
+    width: 100%;
+    border-radius: 20px;
+}
+
+.product-name {
+    display: flex;
+    justify-content: space-between;
+    font-weight: 600;
+}
+
+.heart-icon {
+    background-color: white;
+    border-radius: 50%;
+    width: 25px;
+    height: 25px;
+    position: absolute;
+    top: 20px;
+    right: 20px;
+}

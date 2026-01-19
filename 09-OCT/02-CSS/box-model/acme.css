@@ -1,0 +1,29 @@
+* {
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+}
+
+nav a {
+    float: left;
+    text-decoration: none;
+}
+
+nav div {
+    float: right;
+    padding: 30px 0;
+}
+
+nav div a {
+    margin-right: 50px;
+    font-weight: 800;
+}
+
+nav a p {
+    font-size: 28px;
+}
+
+header {
+    display: flex;
+    flex-direction: column;
+}
+

@@ -1,0 +1,42 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url('page-bg.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.quote-div {
+    margin-top: 50px;
+    width: 60%;
+    height: 60vh;
+    background-color: white;
+    border-radius: 20px;
+    opacity: 0.8;
+}
+
+.quotes {
+    text-align: center;
+    margin-top: 50px;
+    font-size: 48px;
+}
+
+.change-quote {
+    margin-top: 30px;
+    background-color: white;
+    border: none;
+    padding: 10px 30px;
+    border-radius: 30px;
+}
+
+.change-quote:hover {
+    background-color: rgb(230, 230, 230);
+}

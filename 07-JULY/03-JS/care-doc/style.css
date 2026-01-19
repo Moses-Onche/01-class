@@ -1,0 +1,117 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+}
+
+body {
+    background-color: whitesmoke;
+}
+
+section {
+    margin: 50px;
+}
+
+.patient-profile {
+    display: flex;
+    align-items: center;
+    margin: 20px 0;
+}
+
+.profile-picture {
+    border-radius: 50%;
+    width: 100px;
+    margin-right: 20px;
+}
+
+.patient-name {
+    font-weight: 600;
+    font-size: 20px;
+}
+
+.active {
+    background-color: rgb(235, 235, 235);
+    color: green;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+.tabs {
+    display: flex;
+    gap: 50px;
+    list-style: none;
+}
+
+.tabs li {
+    padding: 10px;
+}
+
+.tabs li:first-child {
+    border-bottom: solid 2px blue;
+    font-weight: 700;
+}
+
+.tabs li span {
+    font-size: 12px;
+    font-weight: 800;
+    border: solid 1px grey;
+    padding: 4px;
+    border-radius: 4px;
+    margin-left: 4px;
+}
+
+.tabs-drop {
+    border-bottom: solid 2px blue;
+    padding: 10px;
+    display: none;
+}
+
+.personal {
+    margin: 20px 0;
+}
+
+.patient-details-first {
+    width: 100%;
+}
+
+.patient-details-second {
+    width: 100%;
+    display: none;
+}
+
+.first-tr td {
+    color: gray;
+    padding-bottom: 5px;
+}
+
+.second-tr td {
+    font-weight: 600;
+    padding-bottom: 30px;
+}
+
+@media (max-width: 600px) {
+    .patient-details-first {
+        display: none;
+    }
+
+    .patient-details-second {
+        display: block;
+        width: 100%;
+        /* border: solid 1px red; */
+    }
+
+    .patient-details-second td:first-child {
+        padding-right: 200px;
+    }
+
+    .tabs {
+        display: none;
+    }
+
+    .tabs-drop {
+        display: block;
+    }
+}

@@ -1,0 +1,35 @@
+* {
+    /* border: solid 1px red; */
+    margin: 0;
+    padding: 0;
+}
+
+h2 {
+    color: purple;
+}
+
+.other-topics {
+    font-size: 64px;
+}
+
+#first-topic {
+    color: orange;
+}
+
+#first-div > p {
+    text-decoration: underline;
+}
+
+button {
+    margin: 50px;
+    background-color: blue;
+    color: white;
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+}
+
+button:hover {
+    background-color: orangered;
+    color: black;
+}

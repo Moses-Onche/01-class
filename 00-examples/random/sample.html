@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Form</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type='text/css' media='screen' href='main.css'>
+    <script src='main.js'></script>
+</head>
+<body>
+    <form action="" method="" target="_blank" autocomplete="on">
+        <label for="firstName">First Name:</label>
+        <input type="text" name="" id="" maxlength="5">
+        <br><br>
+        <label for="lastName">Last Name:</label>
+        <input type="text" name="" id="">
+        <br><br>
+        <label for="email">Email:</label>
+        <input type="email" name="" id="">
+        <br><br>
+        <label for="password">Password:</label>
+        <input type="password" name="" id="" required>
+        <p style="color: green; font-size: 12px;">Must have at least 8 characters</p>
+        <p style="color: green; font-size: 12px;">Must include at least 1 uppercase letter</p>
+        <p style="color: green; font-size: 12px;">Must include at least 1 special character (*%#*@)</p>
+        <br><br>
+        <label for="postalCode">Postal Code</label>
+        <input type="number" name="" id="">
+        <br><br>
+        <label for="range">Range</label>
+        <input type="range" name="" id="">
+        <br><br>
+        <label for="dob">Date of Birth</label>
+        <input type="datetime-local" name="" id="">
+        <input type="submit" value="Register" disabled>
+        <input type="reset" value="Reset">
+
+        <fieldset>
+            <legend>Question 1</legend>
+            <p>Who is the current president of Nigeria?</p>
+            <label for="question1"></label>
+            <input type="text">
+        </fieldset>
+        <fieldset>
+            <legend>Question 2</legend>
+            <p>What year did Nigeria gain independence?</p>
+            <label for="question1"></label>
+            <input type="text">
+        </fieldset>
+    </form>
+</body>
+</html>

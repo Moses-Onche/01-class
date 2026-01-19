@@ -1,0 +1,2 @@
+- Installation, Github and Hosting
+- Resources (assets), CSS & Components

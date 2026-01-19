@@ -1,0 +1,49 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+img {
+    width: 200px;
+}
+
+.activities-box {
+    border: solid 4px #002d54;
+    width: 40%;
+    padding: 15px;
+}
+
+.activity {
+    display: flex;
+    border-bottom: solid 1px #002d54;
+    padding: 10px;
+}
+
+.activity p {
+    margin-left: 10px;
+}
+
+.input-box {
+    padding: 10px;
+}
+
+.input-button {
+    background-color: #002d54;
+    border: none;
+    border-radius: 4px;
+    color: white;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+.input-button:hover {
+    background-color: #004785;
+}

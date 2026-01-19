@@ -1,0 +1,43 @@
+div {
+    width: 400px;
+    height: 30px;
+    padding: 10px;
+    font-size: 2em;
+}
+
+.static {
+    border: solid 1px red;
+    position: static;
+    top: 70px;
+    left: 70px;
+}
+
+.relative {
+    border: solid 1px blue;
+    position: relative;
+    top: 30px;
+    left: 30px;
+}
+
+.fixed {
+    border: solid 1px green;
+    position: fixed;
+    bottom: 40px;
+    right: 40px;
+}
+
+.relative-container {
+    border: solid 1px purple;
+    position: relative;
+    height: 400px;
+    top: 100px;
+}
+
+.absolute-container {
+    border: solid 1px yellow;
+    position: absolute;
+    width: 30px;
+    font-size: 10px;
+    top: 10px;
+    right: 10px;
+}

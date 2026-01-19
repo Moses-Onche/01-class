@@ -1,0 +1,28 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.main {
+    display: flex;
+    justify-content: center;
+    padding-top: 30px;
+    gap: 20px;
+}
+
+.left-div {
+    width: 400px;
+    height: 80vh;
+    overflow-y: auto;
+    scrollbar-width: none;
+    border: solid 1px red;
+}
+
+.right-div {
+    width: 400px;
+    height: 80vh;
+    overflow-y: auto;
+    scrollbar-width: none;
+    border: solid 1px blue;
+}

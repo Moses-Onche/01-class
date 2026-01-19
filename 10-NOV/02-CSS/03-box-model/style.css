@@ -1,0 +1,30 @@
+* {
+    border: solid 1px red;
+    padding: 0;
+    margin: 0;
+}
+
+.main {
+    width: 30%;
+}
+
+button, a {
+    padding: 10px;
+}
+
+.first-div, .second-div {
+    width: 400px;
+    height: 200px;
+    margin: 20px;
+}
+
+.first-div {
+    border: solid 1px blue;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.second-div {
+    border: solid 1px green;
+}
+

@@ -1,0 +1,45 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+h1 {
+    color: blue; 
+}
+
+p {
+    background-color: rgb(198, 197, 197);
+}
+
+.different-color {
+    background-color: blueviolet;
+}
+
+#first-p {
+    background-color: darkcyan;
+}
+
+.third-p {
+    border: solid 2px blue;
+}
+
+.item {
+    margin-top: 30px;
+    width: 300px;
+    border: solid 1px black;
+    border-radius: 10px;
+}
+
+.item img {
+    width: 100%;
+}
+
+.item h4 {
+    margin: 10px;
+}
+
+.item p {
+    background: none;
+    margin: 10px;
+}

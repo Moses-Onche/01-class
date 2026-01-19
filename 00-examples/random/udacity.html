@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Udacity</title>
+    <style>
+        #label-password, #input-password {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <div id="main">
+        <div>
+            <button id="signup">Sign Up</button>
+            <button id="signin">Sign In</button>
+        </div>
+        <h1>Create Your Account</h1>
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Laboriosam, dicta.</p>
+
+        <label for="email">Email</label>
+        <br>
+        <input type="email" name="" id="">
+        <br><br>
+        <label for="password" id="label-password">Password</label>
+        <br>
+        <input type="password" id="input-password">
+    </div>
+
+    <script>
+        const signIn = document.getElementById('signin');
+        const signUp = document.getElementById('signup');
+        const heading = document.querySelector('h1');
+        const label = document.getElementById('label-password');
+        const input = document.getElementById('input-password');
+
+        // console.log(password);
+
+        signUp.addEventListener("click", () => {
+            heading.textContent = 'Create Your Account';
+            label.style.display = 'none';
+            input.style.display = 'none';
+        })
+
+        signIn.addEventListener("click", () => {
+            heading.textContent = 'Sign in to your account.';
+            label.style.display = 'block';
+            input.style.display = 'block';
+        })
+    </script>
+</body>
+</html>

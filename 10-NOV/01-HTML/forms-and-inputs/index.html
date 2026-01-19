@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="description" content="Learning about HTML forms" />
+    <title>Forms and Inputs</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" type="text/css" media="screen" href="main.css" />
+    <script src="main.js"></script>
+  </head>
+  <body>
+    <form action="" method="get">
+      <label for="first-name"
+        >First Name:
+        <input type="text" />
+      </label>
+      <br />
+      <label for="last-name"
+        >Last Name:
+        <input type="text" />
+      </label>
+      <br />
+      <input type="text" placeholder="Search for products" />
+      <br />
+      <label for="email"
+        >Email:
+        <input type="email" name="" id="" />
+      </label>
+      <br />
+      <label for="password"
+        >Password
+        <input type="password" name="" id="" />
+      </label>
+      <br />
+      <label for="quantity"
+        >Quantity
+        <input type="number" name="" id="" />
+      </label>
+      <br />
+      <label for="price"
+        >Price: N50,000 - N700,000
+        <input type="range" name="" id="" min="50000" max="700000" />
+      </label>
+      <br />
+      <label for="date"
+        >Book Your Appointement:
+        <input type="date" name="" id="" />
+      </label>
+      <input type="datetime-local" name="" id="" />
+      <br />
+      <label for="age"
+        >Select Your Age Group: <input type="radio" name="" id="" />15 - 25
+        <input type="radio" name="" id="" />25 - 35
+        <input type="radio" name="" id="" />35 - 45
+      </label>
+      <br />
+      <label for="music"
+        >Select your style of Music
+        <input type="checkbox" name="" id="" />Reggae
+        <input type="checkbox" name="" id="" />R&B
+        <input type="checkbox" name="" id="" />Afrobeats
+        <input type="checkbox" name="" id="" />Highlife
+        <input type="checkbox" name="" id="" />Fuji
+      </label>
+      <br />
+      <label for="location-dropdown">
+        <select name="" id="">
+          <option value="gwarimpa">Gwarimpa</option>
+          <option value="wuse">Wuse</option>
+          <option value="garki">Garki</option>
+          <option value="maitama">Maitama</option>
+          <option value="wuye">Wuye</option>
+          <option value="asokoro">Asokoro</option>
+        </select>
+      </label>
+      <br />
+      <label for="passport"
+        >Upload your passport (2MB max)
+        <input type="file" name="" id="" />
+      </label>
+      <br /><br /><br />
+      <input type="submit" value="Complete Your Registration" />
+      <input type="reset" value="Reset" />
+
+      <fieldset>
+        <legend>Personal Info</legend>
+        <label for="name">Full Name</label>
+        <input type="text" required maxlength="10" />
+        <br />
+        <label for="email">Email Address</label>
+        <input type="email" name="" id="" />
+        <br />
+        <label for="password">Password</label>
+        <input
+          type="password"
+          name=""
+          id=""
+          pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,}"
+        />
+        <br />
+        <label for="number">Phone Number</label>
+        <input type="text" />
+        <br />
+
+        <br />
+        <input type="submit" value="Complete Your Registration" />
+      </fieldset>
+    </form>
+
+    <h2 class="contrast">Testing Contrast</h2>
+  </body>
+</html>

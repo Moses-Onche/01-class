@@ -1,0 +1,219 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+
+a {
+    text-decoration: none;
+}
+
+h2 {
+    font-size: 30px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+}
+
+nav a {
+    color: black;
+    font-weight: 600;
+    transition: all 0.4s;
+}
+
+nav a:hover {
+    color: orangered;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.nav-links {
+    width: 40%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.orange-button {
+    display: flex;
+    align-items: center;
+    padding-right: 15px;
+    border-radius: 30px;
+    border: none;
+    background-color: orangered;
+    color: white;
+}
+
+.orange-icon {
+    background-color: black;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+.hero-section {
+    padding-top: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.hero-section h1 {
+    width: 70%;
+    font-size: 64px;
+    margin-bottom: 20px;
+}
+
+.hero-section p {
+    width: 40%;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+/* .brain-image-con {
+    margin-top: 20px;
+    width: 90%;
+    height: 150vh;
+    overflow: scroll;
+    display: flex;
+    align-items: start;
+    justify-content: center;
+    border: solid 1px blue;
+} */
+
+/* .brain-image {
+    width: 200%;
+    height: 200%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(228, 228, 228);
+    border-top-left-radius: 50%;
+    border-top-right-radius: 50%;
+    border: solid 1px red;
+} */
+
+.glass-brain {
+    margin-top: 20px;
+}
+
+
+/* Second Section */
+.section {
+    margin: 10px 20px;
+}
+
+.offer {
+    display: flex;
+    justify-content: space-between;
+    font-weight: 600;
+}
+
+.offer span {
+    display: flex;
+    align-items: center;
+}
+
+.boxes {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 100px;
+}
+
+.box {
+    width: 45%;
+    background-color: rgb(220, 220, 220);
+    border-radius: 20px;
+    padding: 30px;
+}
+
+.box h2 {
+    display: flex;
+    align-items: center;
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+.box p {
+    font-size: 18px;
+}
+
+.ready {
+    padding: 80px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.ready p {
+    margin: 30px 0 45px 0;
+}
+
+.brainpower-part {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 50px;
+}
+
+.brainpower-part > div {
+    width: 45%;
+}
+
+.brainpower-part div p {
+    margin: 30px 0;
+}
+
+.innovation-box {
+    background-color: rgb(220, 220, 220);
+    border-radius: 20px;
+    padding: 30px;
+    height: 500px;
+    overflow-y: scroll;
+    scrollbar-width: none;
+}
+
+.innovation-content {
+    width: 100%;
+}
+
+.innovation-item {
+    padding: 4px;
+    border-radius: 4px;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.innovation-icon {
+    padding: 4px;
+    border-radius: 4px;
+    background-color: rgb(220, 220, 220);
+    margin-right: 10px;
+}
+
+/* Responsiveness */
+@media (max-width: 600px) {
+    .nav-links {
+        flex-direction: column;
+    }
+
+    .orange-button {
+        height: max-content;
+    }
+}

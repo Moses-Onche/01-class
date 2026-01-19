@@ -1,0 +1,38 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+p {
+    background-color: whitesmoke;
+}
+
+#third-paragraph {
+    background-color: lemonchiffon;
+    text-align: justify;
+    line-height: 1.5;
+    letter-spacing: 0.5px;
+    text-transform: capitalize;
+}
+
+.underlined-topics {
+    text-decoration: underline;
+}
+
+.japanese-cars li {
+    font-size: 24px;
+}
+
+.final-topic {
+    width: max-content;
+}
+
+.final-topic:hover {
+    text-decoration: underline;
+    font-size: 30px;
+}
+
+p {
+    color: rgb(42, 86, 33);
+}

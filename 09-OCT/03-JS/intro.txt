@@ -1,0 +1,32 @@
+1. JavaScript is a programming language created in the 1990s by Brendan Eich
+for the Netscape Navigator Web Browser.
+
+
+2. It is named JavaScript because they were riding on the popularity of Java,
+which at the time was the most popular progamming langauage. This marketing
+stunt made worked and JavaScript is now also one of the most popular languages.
+
+
+3. JavaScript mainly uses functional programming and Object Oriented programming
+(OOP). It used to run only in web browsers, i.e the JavaScript engine in the
+Console tab of your browser. But it now runs directly in your computer using
+Node.js runtime environment.
+
+
+4. This means that JavaScript can be used both on the frontend (client side
+or browser) and the backend (server side). JavaScript has a superset form
+called TypeScript.
+
+
+Data Types in JavaScript:
+(Primitive Data Types)
+- Number: whole number (integer), fraction (float)
+- String: characters (alphabet-abc, symbol-!@#$, whitespace- "     ")
+- Boolean: true or false
+- null: zero, empty or nothing
+- undefined: unknown
+- symbol
+
+Data Structures
+- Objects - key: value
+- Arrays

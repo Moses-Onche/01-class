@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Montserrat", sans-serif;
+}
+
+.main {
+    width: 60%;
+    padding: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.product {
+    width: 30%;
+}
+
+.product-image {
+    position: relative;
+}
+
+.product-image img {
+    border-radius: 25px;
+}
+
+.product-image i {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    padding: 2px;
+    background-color: white;
+    border-radius: 50%;
+}
+
+.product-name {
+    display: flex;
+}
+
+.product-name p {
+    width: 50%;
+}
+
+.product-price {
+    text-align: right;
+}
+
+img {
+    width: 100%;
+}
+svg {
+    width: 20px;
+}

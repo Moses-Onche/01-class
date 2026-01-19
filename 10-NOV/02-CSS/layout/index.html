@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Layout</title>
+    <link rel="stylesheet" href="style.css">
+    <link href='https://cdn.boxicons.com/3.0.7/fonts/basic/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+    <div class="product-container">
+        <div class="product-item">
+            <div class="heart-icon">
+                <!-- <i class='bx  bx-heart' style='color:#000000; font-size: 24px;'></i>  -->
+                <!-- <i class='bxf  bx-heart' style='color:#FFFFFF'></i>  -->
+                 <img src="heart-black.svg" alt="">
+            </div>
+            <img src="shoes.webp" alt="product image">
+            <div class="product-name">
+                <p>T-shirt Basic <br> Oversize White</p>
+                <p>$40.00</p>
+            </div>
+        </div>
+        <div class="product-item">
+            <div class="heart-icon">
+                <!-- <i class='bx  bx-heart' style='color:#000000; font-size: 24px;'></i>  -->
+                <!-- <i class='bxf  bx-heart' style='color:#FFFFFF'></i>  -->
+                 <img src="heart-black.svg" alt="">
+            </div>
+            <img src="shoes.webp" alt="product image">
+            <div class="product-name">
+                <p>T-shirt Basic <br> Oversize White</p>
+                <p>$40.00</p>
+            </div>
+        </div>
+        <div class="product-item">
+            <div class="heart-icon">
+                <!-- <i class='bx  bx-heart' style='color:#000000; font-size: 24px;'></i>  -->
+                <!-- <i class='bxf  bx-heart' style='color:#FFFFFF'></i>  -->
+                 <img src="heart-black.svg" alt="">
+            </div>
+            <img src="shoes.webp" alt="product image">
+            <div class="product-name">
+                <p>T-shirt Basic <br> Oversize White</p>
+                <p>$40.00</p>
+            </div>
+        </div>
+        <div class="product-item">
+            <div class="heart-icon">
+                <!-- <i class='bx  bx-heart' style='color:#000000; font-size: 24px;'></i>  -->
+                <!-- <i class='bxf  bx-heart' style='color:#FFFFFF'></i>  -->
+                 <img src="heart-black.svg" alt="">
+            </div>
+            <img src="shoes.webp" alt="product image">
+            <div class="product-name">
+                <p>T-shirt Basic <br> Oversize White</p>
+                <p>$40.00</p>
+            </div>
+        </div>
+        <div class="product-item">
+            <div class="heart-icon">
+                <!-- <i class='bx  bx-heart' style='color:#000000; font-size: 24px;'></i>  -->
+                <!-- <i class='bxf  bx-heart' style='color:#FFFFFF'></i>  -->
+                 <img src="heart-black.svg" alt="">
+            </div>
+            <img src="shoes.webp" alt="product image">
+            <div class="product-name">
+                <p>T-shirt Basic <br> Oversize White</p>
+                <p>$40.00</p>
+            </div>
+        </div>
+        <div class="product-item">
+            <div class="heart-icon">
+                <!-- <i class='bx  bx-heart' style='color:#000000; font-size: 24px;'></i>  -->
+                <!-- <i class='bxf  bx-heart' style='color:#FFFFFF'></i>  -->
+                 <img src="heart-black.svg" alt="">
+            </div>
+            <img src="shoes.webp" alt="product image">
+            <div class="product-name">
+                <p>T-shirt Basic <br> Oversize White</p>
+                <p>$40.00</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const item = document.querySelector('.product-item')
+        const icon = document.querySelector('.heart-icon').children[0];
+        let trigger = true;
+
+        console.log(icon);
+
+        item.addEventListener('click', function(){
+            if (trigger == true) {
+                icon.setAttribute('src', 'heart-red.svg');
+                trigger = false;
+            } else {
+                icon.setAttribute('src', 'heart-black.svg');
+                trigger = true;
+            }
+        })
+    </script>
+</body>
+</html>

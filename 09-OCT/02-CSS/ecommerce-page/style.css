@@ -1,0 +1,345 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Inter", sans-serif;
+}
+
+nav {
+    padding: 25px 80px;
+    background-color: rgb(85, 85, 85);
+    display: flex;
+    justify-content: space-between;
+    color: white;
+}
+
+a {
+    text-decoration: none;
+}
+
+.nav-links a {
+    color: white;
+    margin-right: 30px;
+}
+
+.lang-options p img {
+    width: 15px;
+    border-radius: 50%;
+}
+
+.search {
+    display: flex;
+    align-items: center;
+    padding: 25px 80px;
+    background-color: rgb(40, 40, 40);
+    color: white;
+}
+
+.search img {
+    width: 30px;
+    border-radius: 50%;
+    margin-left: 20px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    margin-right: 5%;
+}
+
+.logo p {
+    font-size: 32px;
+    font-weight: 300;
+    letter-spacing: 0.2px;
+    color: white;
+    margin-left: 5px;
+}
+
+.location {
+    margin-right: 7%;
+}
+
+.location select {
+    background-color: transparent;
+    color: white;
+    border: none;
+    font-size: 20px;
+}
+
+.location select option {
+    background-color: rgb(40, 40, 40);
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+    border: solid 1px rgb(85, 85, 85);
+    border-radius: 50px;
+    padding: 10px;
+}
+
+.search-box input {
+    width: 400px;
+    background: none;
+    border: none;
+}
+
+.notif-icons {
+    margin: 0 20px;
+}
+
+.notif-icons i {
+    position: relative;
+    font-size: 20px;
+    margin: 0 5px;
+}
+
+.notif-icons i .dot {
+    position: absolute;
+    top: 2px;
+    right: 0;
+    width: 6px;
+    height: 6px;
+    background-color: red;
+    border-radius: 50%;
+}
+
+.hero {
+    height: 100vh;
+    background-image: url('./assets/hero-bg.jpg');
+    background-repeat: no-repeat;
+    background-position: top;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 58px;
+}
+
+.hero p {
+    margin: 20px 0;
+}
+
+.light-button {
+    background-color: white;
+    border: none;
+    border-radius: 40px;
+    padding: 20px 25px;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+main section {
+    padding: 40px 80px;
+}
+
+.products-list {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 40px;
+}
+
+.products-list button {
+    background-color: rgb(220, 220, 220);
+    padding: 8px 15px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.products-list button:first-child {
+    background-color: black;
+    color: white;
+}
+
+.products-container {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.product {
+    width: 280px;
+}
+
+.product-image {
+    position: relative;
+}
+
+.product-image img {
+    border-radius: 25px;
+}
+
+.product-image i {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    padding: 2px;
+    background-color: white;
+    border-radius: 50%;
+}
+
+.product-name {
+    display: flex;
+}
+
+.product-name p {
+    width: 50%;
+}
+
+.product-price {
+    text-align: right;
+}
+
+img {
+    width: 100%;
+}
+svg {
+    width: 20px;
+}
+
+.dark-buttons {
+    background-color: black;
+    border: none;
+    border-radius: 30px;
+    color: white;
+    padding: 10px 30px;
+    margin: 20px;
+}
+
+.explore-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    overflow: hidden;
+}
+
+.explore-text {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.explore-text h2 {
+    font-size: 50px;
+    width: 60%;
+}
+
+.explore-text p {
+    width: 25%;
+}
+
+.image-carousel {
+    margin: 30px 0;
+    width: 160%;
+    display: flex;
+}
+
+.image-carousel div {
+    width: 40%;
+    position: relative;
+    margin: 0 10px;
+}
+
+.image-carousel div img {
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+}
+
+.image-carousel div h3 {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    color: white;
+    font-size: 24px;
+    width: 150px;
+}
+
+.deals {
+    height: 80vh;
+    background-image: url('./assets/boy-6331239_1280.jpg');
+    background-position: start;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 30px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    /* padding: 20%; */
+    text-align: center;
+}
+
+.deals h2 {
+    font-size: 50px;
+    width: 60%;
+}
+
+.deals p {
+    width: 60%;
+    margin: 20px 0;
+}
+
+footer {
+    padding: 25px 80px;
+    background-color: rgb(40, 40, 40);
+    color: white;
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer-logo {
+    width: 30%;
+}
+
+.footer-list {
+    display: flex;
+    justify-content: space-between;
+    width: 30%;
+}
+
+.footer-list ul {
+    list-style: none;
+}
+
+.newsletter {
+    border-bottom: solid 1px white;
+    padding: 10px 0;
+}
+
+.newsletter input {
+    background: none;
+    border: none;
+}
+
+@media only screen and (max-width: 600px) {
+    .nav-links, .location, .notif-icons, .icon-slash, .search img {
+        display: none;
+    }
+
+    .search, main section {
+        padding: 20px, 10px;
+    }
+
+    .search {
+        flex-direction: column;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .footer-list {
+        flex-direction: column;
+    }
+}

@@ -1,0 +1,11 @@
+Data types: number, string, boolean, undefined, null
+Variables: storage unit
+Operators: 
+    Arithmetic Operators: (+, -, *, /, %)
+    Comparison Operators: (<, >, ==, ===, >=, <=, !=)
+    Logical Operators: (&&, ||, !=)
+    Tenary Operator: hasTicket ? enter : cannotEnter;
+Conditionals:
+Loops:
+Arrays and Objects:
+Functions:
