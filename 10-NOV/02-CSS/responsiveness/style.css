@@ -1,0 +1,78 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Open Sans", sans-serif;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+}
+
+.logo {
+    display: flex;
+    font-weight: 600;
+}
+
+.logo img {
+    width: 30px;
+    height: 30px;
+    margin-right: 10px;
+}
+
+.logo p {
+    font-size: 24px;
+}
+
+.nav-links {
+    width: 40%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.signup {
+    background: none;
+    border: none;
+    margin-right: 10px;
+}
+
+.signin {
+    background-color: darkblue;
+    border: none;
+    border-radius: 25px;
+    padding: 10px 30px;
+    color: white;
+}
+
+.hero-section {
+    background-image: url(./cargo-vessel-ship-2-1.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    height: 100vh;
+    color: white;
+    padding: 200px 0 0 40px;
+}
+
+.expedition {
+    border: solid 1px white;
+    width: max-content;
+    padding: 5px 10px;
+    border-radius: 20px;
+}
+
+@media (max-width: 600px) {
+    .nav-links {
+        display: none;
+    }
+}
