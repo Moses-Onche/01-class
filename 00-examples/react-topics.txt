@@ -1,2 +1,46 @@
-- Installation, Github and Hosting
+Week 1
+- What is React?
+    - React official site
+    - Installation with Vite
+    - Publish to Github and pull from Github
 - Resources (assets), CSS & Components
+    - JSX - HTML
+    - JSX - CSS
+    - Build a single page using Components
+- Hooks 1
+    - useState()
+    - Handling forms and inputs
+    - Conditional rendering using a search field
+
+Week 2
+- Routing
+    - React Router
+    - Build a multipage website
+    - Dynamic routes (useParams)
+- Props
+    - Reusable components
+    - Prop drilling
+    - Build a dynamic web application
+- Hooks 2
+    - useEffect()
+    - fetch movies API
+    - Build an SPA
+
+Week 3
+- Hooks 3
+    - useMemo()
+    - 
+- State management
+    - Context API intro
+    - 
+
+Week 4
+- Plan project
+    - App idea
+    - Business Case
+    - Design System
+- Build 1
+    - Define routes and build components
+    - Build UI and integrate API
+- Build 2
+    - Final polish and deploy to the internet (hosting)
