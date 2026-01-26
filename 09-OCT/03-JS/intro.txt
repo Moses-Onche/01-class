@@ -17,6 +17,13 @@ Node.js runtime environment.
 or browser) and the backend (server side). JavaScript has a superset form
 called TypeScript.
 
+let age = 18;
+let gravity = 9.8;
+
+let balance1: number = 800;
+let balance: string = '5000'
+balance + 500 = 5500
+balance + 500 = 5000500
 
 Data Types in JavaScript:
 (Primitive Data Types)
