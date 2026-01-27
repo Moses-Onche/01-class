@@ -39,3 +39,76 @@ for (let i = 0; i <= fruits.length - 1; i++) {
 
 // reading
 // 1 year
+
+// Objects
+// Objects are data structures that store data of different types in a group
+// Data is stored using key-value pairs and is unordered.
+
+const emptyObject = {}
+const table = {
+    color: 'Brown',
+    material: 'wood',
+    numberOfLegs: 4,
+    height: 0.6,
+    length: 1.5,
+    isMovable: true,
+    isCollapsible: false,
+    displayText: function (){
+        return 'this is a brown table.';
+    }
+}
+
+console.log(table.color)
+console.log(table.numberOfLegs)
+console.log(table.isCollapsible)
+console.log(table.displayText());
+console.log();
+
+// Functions
+// A function is a block of code written to carry out a specific task.
+// Functions work like computers i.e they sometimes take in input,
+// process stuff and give an output.
+// Input: parameter or argument
+// Process: logic or action
+// Output: return
+
+// Declaration
+function example(){}
+
+// Call or Invoke
+example();
+
+// Log Names to the console
+// 'firstName' is the parameter
+function sayHello(firstName){
+    console.log('Hello ' + firstName);
+}
+
+sayHello('Moses')
+sayHello('Chima')
+sayHello('Confidence')
+sayHello('Segun')
+sayHello('Abdulkarim')
+// When real values are passed into the function like the names above
+// They are called arguments
+
+// Addition Function
+// input: num1, num2
+// output: return answer
+function addition(num1, num2){
+    if (typeof num1 != 'number' || typeof num2 != 'number') {
+        console.log('The input is invalid')
+    } else {
+        let answer = num1 + num2;
+        return answer;
+    }
+}
+
+console.log(addition(3, 2));
+console.log(addition(9, 'Adam'));
+
+// IIFE (Immediately Invoked Function Expression)
+// Self Invoking Function
+(function (){
+    console.log('Something');
+})()
