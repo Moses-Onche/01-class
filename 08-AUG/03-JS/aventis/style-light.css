@@ -1,0 +1,68 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+a {
+    text-decoration: none;
+}
+
+h3 {
+    color: black;
+    font-size: 46px;
+}
+
+body {
+    background-color: white;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 30px;
+}
+
+.logo {
+    font-size: 20px;
+    color: orangered;
+    font-weight: 600;
+}
+
+.nav-links {
+    width: 30%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.nav-links a {
+    color: black;
+    transition: all 0.3s ease-in;
+}
+
+.nav-links a:hover {
+    color: orangered;
+}
+
+.nav-links img {
+    width: 16px;
+    height: 16px;
+}
+
+.orange-header {
+    color: orangered;
+}
+
+.hero-section button {
+    background-color: orangered;
+    border: none;
+    color: white;
+    padding: 10px 40px;
+    border-radius: 5px;
+}
+
+.right-side {
+    text-align: right;
+}
