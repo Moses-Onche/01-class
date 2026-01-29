@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nigerian Tax Calculator 2026</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f4f4f4;
+        }
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+        form {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+        input, select {
+            width: 100%;
+            padding: 8px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box;
+        }
+        .hint {
+            font-size: 0.85em;
+            color: #666;
+            margin-top: -10px;
+            margin-bottom: 15px;
+        }
+        button {
+            width: 100%;
+            padding: 10px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        button:hover {
+            background-color: #45a049;
+        }
+        #result {
+            margin-top: 20px;
+            padding: 15px;
+            background: #e8f4fd;
+            border-radius: 8px;
+            display: none;
+        }
+        .section {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <h1>Nigerian Tax Calculator (Based on 2026 Laws)</h1>
+    <form id="taxForm">
+        <label for="userType">Select User Type:</label>
+        <select id="userType" required>
+            <option value="">--Choose--</option>
+            <option value="employee">Employee (PAYE)</option>
+            <option value="smallBusiness">Small Business</option>
+        </select>
+
+        <div id="employeeSection" class="section">
+            <label for="monthlySalary">Monthly Salary (₦):</label>
+            <input type="number" id="monthlySalary" min="0" step="0.01">
+            <p class="hint">Enter your gross monthly salary. Annual income will be calculated as 12 times this amount.</p>
+
+            <label for="annualRent">Annual Rent Paid (₦):</label>
+            <input type="number" id="annualRent" min="0" step="0.01">
+            <p class="hint">Rent relief: Deduct up to 20% of your annual rent (max ₦500,000). This reduces your taxable income, lowering your overall tax burden.</p>
+
+            <label for="pension">Annual Pension Contribution (₦):</label>
+            <input type="number" id="pension" min="0" step="0.01">
+            <p class="hint">Typically 8% of basic salary. Deductible from taxable income, encouraging retirement savings and reducing current tax.</p>
+
+            <label for="otherDeductions">Other Annual Deductions (NHF 2.5%, NHIS, etc.) (₦):</label>
+            <input type="number" id="otherDeductions" min="0" step="0.01">
+            <p class="hint">Includes NHF (2.5% of basic), NHIS contributions. These are exempt from tax, further lowering your payable amount.</p>
+        </div>
+
+        <div id="smallBusinessSection" class="section">
+            <label for="turnover">Annual Turnover (₦):</label>
+            <input type="number" id="turnover" min="0" step="0.01">
+            <p class="hint">Total annual sales/revenue. If ≤ ₦100 million and other criteria met, exempt from CIT.</p>
+
+            <label for="fixedAssets">Total Fixed Assets Value (₦):</label>
+            <input type="number" id="fixedAssets" min="0" step="0.01">
+            <p class="hint">Value of assets like equipment, property. Must be ≤ ₦250 million for exemption.</p>
+
+            <label for="professional">Is this a Professional Services Business?</label>
+            <select id="professional">
+                <option value="no">No</option>
+                <option value="yes">Yes</option>
+            </select>
+            <p class="hint">Professional services (e.g., law, accounting) do not qualify for small company exemptions.</p>
+
+            <label for="profits">Assessable Profits (₦):</label>
+            <input type="number" id="profits" min="0" step="0.01">
+            <p class="hint">Profits after expenses. Used to calculate CIT if not exempt (30% rate for non-exempt).</p>
+        </div>
+
+        <button type="button" onclick="calculateTax()">Calculate Tax</button>
+    </form>
+
+    <div id="result"></div>
+
+    <script>
+        const userTypeSelect = document.getElementById('userType');
+        const employeeSection = document.getElementById('employeeSection');
+        const smallBusinessSection = document.getElementById('smallBusinessSection');
+        const resultDiv = document.getElementById('result');
+
+        userTypeSelect.addEventListener('change', function() {
+            employeeSection.style.display = 'none';
+            smallBusinessSection.style.display = 'none';
+            if (this.value === 'employee') {
+                employeeSection.style.display = 'block';
+            } else if (this.value === 'smallBusiness') {
+                smallBusinessSection.style.display = 'block';
+            }
+        });
+
+        function calculateTax() {
+            const userType = userTypeSelect.value;
+            let output = '';
+
+            if (userType === 'employee') {
+                const monthlySalary = parseFloat(document.getElementById('monthlySalary').value) || 0;
+                const annualGross = monthlySalary * 12;
+                const annualRent = parseFloat(document.getElementById('annualRent').value) || 0;
+                const pension = parseFloat(document.getElementById('pension').value) || 0;
+                const otherDeductions = parseFloat(document.getElementById('otherDeductions').value) || 0;
+
+                const rentRelief = Math.min(annualRent * 0.2, 500000);
+                const totalDeductions = rentRelief + pension + otherDeductions;
+                const taxableIncome = Math.max(annualGross - totalDeductions, 0);
+
+                const tax = computeProgressiveTax(taxableIncome);
+
+                output = `
+                    <h2>Employee Tax Calculation</h2>
+                    <p>Annual Gross Income: ₦${annualGross.toFixed(2)}</p>
+                    <p>Rent Relief: ₦${rentRelief.toFixed(2)}</p>
+                    <p>Total Deductions: ₦${totalDeductions.toFixed(2)}</p>
+                    <p>Taxable Income: ₦${taxableIncome.toFixed(2)}</p>
+                    <p>Estimated Annual PAYE Tax: ₦${tax.toFixed(2)}</p>
+                    <p>Monthly Tax Deduction: ₦${(tax / 12).toFixed(2)}</p>
+                `;
+            } else if (userType === 'smallBusiness') {
+                const turnover = parseFloat(document.getElementById('turnover').value) || 0;
+                const fixedAssets = parseFloat(document.getElementById('fixedAssets').value) || 0;
+                const professional = document.getElementById('professional').value === 'yes';
+                const profits = parseFloat(document.getElementById('profits').value) || 0;
+
+                let isExempt = turnover <= 100000000 && fixedAssets <= 250000000 && !professional;
+                let tax = 0;
+                let rate = 0;
+
+                if (!isExempt) {
+                    rate = 0.3; // Standard CIT rate 30%
+                    tax = profits * rate;
+                }
+
+                output = `
+                    <h2>Small Business Tax Calculation</h2>
+                    <p>Annual Turnover: ₦${turnover.toFixed(2)}</p>
+                    <p>Fixed Assets: ₦${fixedAssets.toFixed(2)}</p>
+                    <p>Professional Services: ${professional ? 'Yes' : 'No'}</p>
+                    <p>Assessable Profits: ₦${profits.toFixed(2)}</p>
+                    <p>Exempt from CIT: ${isExempt ? 'Yes (0% tax)' : 'No (30% tax)'}</p>
+                    <p>Estimated CIT: ₦${tax.toFixed(2)}</p>
+                `;
+            } else {
+                output = '<p>Please select a user type.</p>';
+            }
+
+            resultDiv.innerHTML = output;
+            resultDiv.style.display = 'block';
+        }
+
+        function computeProgressiveTax(income) {
+            if (income <= 800000) return 0;
+
+            let tax = 0;
+            let brackets = [
+                { min: 0, max: 800000, rate: 0 },
+                { min: 800001, max: 3000000, rate: 0.15 },
+                { min: 3000001, max: 12000000, rate: 0.18 },
+                { min: 12000001, max: 25000000, rate: 0.21 },
+                { min: 25000001, max: 50000000, rate: 0.23 },
+                { min: 50000001, max: Infinity, rate: 0.25 }
+            ];
+
+            
+            let prevMax = 0;
+            for (let bracket of brackets) {
+                if (income > prevMax) {
+                    const taxableInBracket = Math.min(income, bracket.max) - Math.max(prevMax, bracket.min - 1);
+                    tax += taxableInBracket > 0 ? taxableInBracket * bracket.rate : 0;
+                    prevMax = bracket.max;
+                }
+            }
+            return tax;
+        }
+    </script>
+    <p style="text-align: center; font-size: 0.8em; color: #888; margin-top: 20px;">Note: This is a simplified calculator based on Nigeria Tax Act 2025. Consult a tax professional for accurate advice.</p>
+</body>
+</html>
