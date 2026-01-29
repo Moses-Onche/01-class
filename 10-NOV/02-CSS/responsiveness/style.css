@@ -16,6 +16,7 @@ nav {
     display: flex;
     justify-content: space-between;
     padding: 20px;
+    position: relative;
 }
 
 .logo {
@@ -38,6 +39,14 @@ nav {
     display: flex;
     align-items: center;
     justify-content: space-between;
+}
+
+.nav-links-small {
+    display: none;
+}
+
+.signup-buttons {
+    display: flex;
 }
 
 .signup {
@@ -71,7 +80,57 @@ nav {
     border-radius: 20px;
 }
 
+.menu {
+    background-color: darkblue;
+    width: 30px;
+    height: 30px;
+    padding: 5px;
+}
+
+.menu:hover {
+    .nav-links-small {
+        display: inline;
+    }
+}
+
+.menu img {
+    width: 20px;
+    height: 20px;
+}
+
+/* Mobile */
 @media (max-width: 600px) {
+    .nav-links {
+        display: none;
+    }
+
+    .signin {
+        display: none;
+    }
+
+    nav:hover .nav-links-small{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        position: absolute;
+        top: 70px;
+        background-color: darkblue;
+        width: 100%;
+        margin-left: -20px;
+        height: 100vh;
+        opacity: 0.9;
+    }
+
+    nav:hover .nav-links-small a {
+        padding: 36px 40px;
+        color: white;
+        border: 1px solid white;
+        width: 100%;
+    }
+}
+
+/* Tablet */
+@media (max-width: 900px) {
     .nav-links {
         display: none;
     }
