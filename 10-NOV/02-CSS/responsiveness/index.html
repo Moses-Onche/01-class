@@ -24,13 +24,25 @@
                 <a href="">Services</a>
                 <a href="">Contact</a>
             </div>
+            <div class="nav-links-small">
+                <a href="">Home</a>
+                <a href="">Shipping</a>
+                <a href="">Tracking</a>
+                <a href="">Products</a>
+                <a href="">Services</a>
+                <a href="">Contact</a>
+            </div>
 
             <!-- SignUp Buttons -->
              <div class="signup-buttons">
                 <button class="signup">Sign Up</button>
                 <button class="signin">Sign In</button>
+                <div class="menu">
+                    <img src="./open-light.png" alt="">
+                </div>
              </div>
         </nav>
+
         <div class="hero-section">
             <p class="expedition">EXPEDITION GLOBAL REACH</p>
             <h1>Precision in <br> Every Shipment</h1>
@@ -47,5 +59,19 @@
     </header>
     <main></main>
     <footer></footer>
+
+    <script>
+        const toggle = document.querySelector('.menu')
+        const menu = document.querySelector('.nav-links-small')
+
+        toggle.addEventListener('click', function(){
+            if (menu.style.display == 'flex') {
+                menu.style.display = 'none';
+            } else {
+                menu.style.display = 'flex';
+            }
+
+        })
+    </script>
 </body>
 </html>

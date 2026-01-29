@@ -34,7 +34,7 @@ document.body.appendChild(newParagraph);
 const topicOne = document.getElementById('first-topic');
 console.log(topicOne);
 // 2.2 By Class
-const topicTwo = document.getElementsByClassName('other-topics');
+const topicTwo = document.getElementsByClassName('other-topics')[1];
 console.log(topicTwo)
 // 2.3 By Tag
 const paragraphs = document.getElementsByTagName('p');
@@ -49,3 +49,19 @@ paragraphs[1].style.color = 'blue';
 paragraphs[1].style.fontStyle = 'italic';
 
 // 2.4 Universal Selector
+// Selecting a single element
+const variableNameElement = document.querySelector('img');
+const variableNameId = document.querySelector('#first-topic');
+const variableNameClass = document.querySelector('.video-div');
+const variableNameClass1 = document.querySelector('.product-div, .product-item');
+
+// Selecting a group
+const variableGroup = document.querySelectorAll('p');
+console.log(variableGroup);
+
+for (let i = 0; i <= variableGroup.length - 1; i++){
+    variableGroup[i].style.color = 'yellow';
+}
+
+// variableGroup.forEach((function (){})())
+variableGroup.forEach((item) => { item.style.color = 'red' })
