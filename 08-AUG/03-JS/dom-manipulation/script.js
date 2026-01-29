@@ -38,3 +38,19 @@ console.log(mainHeading);
 mainHeading.appendChild(newElement);
 
 mainHeading.textContent += 'New Heading';
+
+// Examples of using query Selector on single elements
+document.querySelector('img') // selecting element/tag
+document.querySelector('#first-topic') // selecting id
+document.querySelector('.product-item') // selecting class
+document.querySelector('.product-div, .product-item') // selecting multiple classes
+
+// Examples of selecting multiple elements
+const paragraphs = document.querySelectorAll('p');
+console.log(paragraphs);
+
+for (let i = 0; i <= paragraphs.length - 1; i++){
+    paragraphs[i].style.color = 'green';
+}
+
+paragraphs.forEach((item) => { item.style.textDecoration = 'underline' });
